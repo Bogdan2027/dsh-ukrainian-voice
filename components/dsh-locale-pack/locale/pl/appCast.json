@@ -1,0 +1,11 @@
+{
+  "active": "Działający",
+  "close": "Zamknij {name}",
+  "failureCapture": "Nie udało się uruchomić przeglądu",
+  "failureDisplay": "Nie udało się wyświetlić obrazka podglądu",
+  "failureScreenRecordingRequired": "Zezwól na nagrywanie ekranu w celu korzystania z komputera DSH, aby przeglądać okna",
+  "failureUnavailable": "Przeglądy na żywo nie są dostępne w tej aplikacji desktopowej",
+  "openPermissions": "Otwórz uprawnienia",
+  "retry": "Spróbuj ponownie",
+  "title": "Przekształcenie aplikacji"
+}

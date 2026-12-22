@@ -1,0 +1,21 @@
+{
+  "candidate.noCwd": "(אין תיקיית עבודה)",
+  "crumb.root": "סביבת עבודה",
+  "drop.reference": "הפנה למפגש זה",
+  "drop.referenceFailed": "לא ניתן היה להפנות למפגש זה. נסה שוב.",
+  "fileOpen.close": "סגור",
+  "fileOpen.failed": "לא ניתן היה לפתוח את “{path}”. נסו שוב או סגרו את ההודעה הזו.",
+  "fileOpen.retry": "נסו שוב",
+  "fileOpen.title": "לא ניתן היה לפתוח את הקובץ",
+  "menu.addToChat": "הוסף לשיחה",
+  "menu.addToChatFailed": "לא ניתן הוסיף את הקובץ. חזור לשיחה ונסה שוב.",
+  "section.files": "קבצים ותיקיות",
+  "section.sessions": "הפעלות",
+  "section.subagents": "סוכני משנה",
+  "time.days": "{n}d",
+  "time.hours": "{n}h",
+  "time.minutes": "{n}min",
+  "time.months": "{n}mo",
+  "time.now": "עכשיו",
+  "time.years": "{n}y"
+}

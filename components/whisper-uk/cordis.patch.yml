@@ -1,0 +1,14 @@
+# Local Ukrainian recognizer for the Voice input bundle.
+# The runtime, the faster-whisper package and the Whisper model live beside this
+# file under runtime/ and data/. Override any path in config if you relocate them.
+- insert:
+    - id: speech-to-text-whisper-uk
+      name: '@local/dsh-whisper-uk'
+      config:
+        providerId: whisper-uk-local
+        language: uk
+        device: cuda
+        computeType: float16
+        cpuThreads: 8
+        beamSize: 5
+        selectOnStart: true

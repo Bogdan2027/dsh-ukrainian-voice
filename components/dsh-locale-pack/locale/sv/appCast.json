@@ -1,0 +1,11 @@
+{
+  "active": "Kör",
+  "close": "Stäng {name}",
+  "failureCapture": "Förhandsgranskningen kunde inte startas",
+  "failureDisplay": "Förhandsvisningsbilden kunde inte visas",
+  "failureScreenRecordingRequired": "Låt skärminspelning för DSH-datoranvändning för att förhandsgranska fönster",
+  "failureUnavailable": "Liveförhandsgranskningar är inte tillgängliga i denna skrivbordsversion",
+  "openPermissions": "Öppna tillstånd",
+  "retry": "Försök igen",
+  "title": "Applikationsomkoppling"
+}

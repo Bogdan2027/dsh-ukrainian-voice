@@ -1,0 +1,16 @@
+{
+  "dialog.close": "Sluiten",
+  "dialog.commandFailed": "Kon de sessie-export niet starten.",
+  "dialog.errorTitle": "Export van sessie mislukt",
+  "dialog.preparingDescription": "Er wordt een ZIP aangemaakt die de geselecteerde Session en diens sub-Sessions evenals bijlagen bevat.",
+  "dialog.preparingTitle": "Sessie exporteren",
+  "dialog.session": "Session: {sessionId}",
+  "dialog.successDescription": "De browser downloadt de sessie-ZIP.",
+  "dialog.successTitle": "Sessiedownload gestart",
+  "menu.copyMarkdown": "Sessie kopiëren als Markdown",
+  "menu.download": "Sessielogboek downloaden",
+  "menu.feedback": "Feedback",
+  "toast.clipboardFailed": "Kon niet schrijven in het klipbord. Controleer de toestemmingen voor het klipbord en probeer het opnieuw.",
+  "toast.copied": "Sessie is gekopieerd als Markdown.",
+  "toast.preparationFailed": "Kon de sessie niet lezen voor kopiëren. Probeer het opnieuw."
+}

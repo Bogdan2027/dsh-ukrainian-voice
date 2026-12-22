@@ -1,0 +1,11 @@
+{
+  "active": "فعال",
+  "close": "بستن {name}",
+  "failureCapture": "پیش‌نمایش نتوانست شروع شود",
+  "failureDisplay": "تصویر پیش‌نمایش قابل نمایش نبود",
+  "failureScreenRecordingRequired": "اجازه ضبط صفحه برای استفاده از DSH روی رایانه را بدهید تا پنجره‌ها پیش‌نمایش شوند",
+  "failureUnavailable": "پیش‌نمایش‌های زنده در این دسکتاپ در دسترس نیستند",
+  "openPermissions": "باز کردن مجوزها",
+  "retry": "تکرار",
+  "title": "مجموعه برنامه"
+}

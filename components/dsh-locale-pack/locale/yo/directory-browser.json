@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Fagilé",
+  "browser.create": "Ṣẹ̀dá",
+  "browser.createIn": "Fọ́ldà tuntun nínú \"{name}\"",
+  "browser.editPath": "Ṣàtúnṣe ọ̀nà",
+  "browser.folderName": "Orúkọ fọ́ldà",
+  "browser.home": "Ilé",
+  "browser.loading": "Ń kó...",
+  "browser.newFolder": "Fọ́ldà tuntun",
+  "browser.open": "Ṣí",
+  "browser.showHidden": "Fi àwọn fáìlì aṣírí hàn",
+  "browser.title": "Yán Àfẹnusọ Àgbègbè Iṣẹ́",
+  "browser.truncated": "Àwọn fódà púpọ̀ jù mọ́ láti tẹ́ sílẹ̀; àkọ́kọ́ náà ni a fi hàn.",
+  "browser.untitledFolder": "Fọ́ldà tí kò ní orúkọ"
+}

@@ -1,0 +1,11 @@
+{
+  "active": "Çalışıyor",
+  "close": "{name} kapat",
+  "failureCapture": "Önizleme başlatılamadı",
+  "failureDisplay": "Önizleme resmi gösterilemedi",
+  "failureScreenRecordingRequired": "Pencereleri önizlemek için DSH Bilgisayar Kullanımı için Ekran Kaydına izin ver",
+  "failureUnavailable": "Canlı önizlemeler bu Masaüstünde kullanılamaz",
+  "openPermissions": "İzinleri aç",
+  "retry": "Yeniden dene",
+  "title": "Uygulama kapsamı"
+}

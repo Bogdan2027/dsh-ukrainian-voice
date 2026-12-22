@@ -1,0 +1,17 @@
+{
+  "failed": "Tidak dapat menampilkan PDF: {message}",
+  "loading": "Merender dokumen...",
+  "pageImage": "Halaman PDF {page}",
+  "password": "PDF ini memerlukan kata sandi; pratinjau yang dilindungi kata sandi tidak didukung.",
+  "rendering": "Merender halaman…",
+  "retry": "Coba lagi",
+  "title": "Gambar",
+  "unsupported": "Pratinjau gambar memerlukan isi file yang lengkap.",
+  "workerFailed": "Proses perenderan PDF tidak dapat dilanjutkan. Silakan coba lagi.",
+  "zoomControls": "Kontrol zoom",
+  "zoomFitWidth": "Sesuaikan lebar",
+  "zoomIn": "Perbesar zoom",
+  "zoomMenu": "Pilih zoom",
+  "zoomOut": "Perkecil",
+  "zoomValue": "{percent}%"
+}

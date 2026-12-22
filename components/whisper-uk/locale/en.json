@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whisper Ukrainian voice input",
+    "description": "Recognizes Ukrainian dictation locally with Whisper large-v3-turbo for the Voice input bundle. Audio stays on this computer. After enabling, click the microphone in the composer, allow microphone access, speak, and press Stop; the text lands in the draft for review. Whisper is selected automatically with Ukrainian as the language. If it is not, choose “Whisper Ukrainian (local)” and “Ukrainian” in the Voice input details. On this computer it runs on the GPU: the first phrase loads the model in a few seconds, later phrases are recognized in under a second. The model takes about 1.6 GB on disk."
+  }
+}

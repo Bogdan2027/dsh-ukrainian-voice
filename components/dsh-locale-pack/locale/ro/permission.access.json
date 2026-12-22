@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Înțeleg riscurile și vreau să continui",
+  "confirm.cancel": "Anulare",
+  "confirm.description": "Accesul complet permite sesiunilor noi să reducă pașii de confirmare și să execute mai multe acțiuni direct, inclusiv operații sensibile, modificări de fișiere sau comenzi externe. Folosiți-l doar atunci când aveți încredere în sarcinile ulterioare.",
+  "confirm.enable": "Activați Acces complet",
+  "confirm.title": "Activați Acces complet?",
+  "description": "Alegeți modul de permisiuni implicit pentru sesiunile noi",
+  "loading": "Se încarcă",
+  "preset.fullAccess": "Acces complet",
+  "preset.readOnly": "Doar citire",
+  "preset.workspaceWrite": "Scriere în spațiul de lucru",
+  "title": "Permisie sesiune implicită",
+  "unavailable": "Nedostupabil"
+}

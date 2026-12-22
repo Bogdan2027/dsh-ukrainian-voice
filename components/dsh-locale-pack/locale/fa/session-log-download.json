@@ -1,0 +1,16 @@
+{
+  "dialog.close": "بستن",
+  "dialog.commandFailed": "امکان شروع خروجی گرفتن از نشست وجود نداشت.",
+  "dialog.errorTitle": "خروجی گرفتن از نشست ناموفق بود",
+  "dialog.preparingDescription": "در حال آماده‌سازی یک فایل ZIP که شامل جلسه انتخاب‌شده، زیرجلسات آن و پیوست‌ها می‌باشد.",
+  "dialog.preparingTitle": "در حال خروجی گرفتن از نشست",
+  "dialog.session": "جلسه: {sessionId}",
+  "dialog.successDescription": "مرورگر در حال دانلود فایل ZIP نشست است.",
+  "dialog.successTitle": "دانلود نشست آغاز شد",
+  "menu.copyMarkdown": "جلسه را به صورت Markdown کپی کنید",
+  "menu.download": "دانلود گزارش نشست",
+  "menu.feedback": "بازخورد",
+  "toast.clipboardFailed": "نتوانسته‌ایم به دسته‌ی یادداشت‌برداری متن کپی کنیم. مجوز دسته‌ی یادداشت‌برداری را بررسی کرده و دوباره امتحان کنید.",
+  "toast.copied": "جلسه به صورت Markdown کپی شد.",
+  "toast.preparationFailed": "نتوانسته‌ایم جلسه را برای کپی خواند. لطفاً دوباره امتحان کنید."
+}

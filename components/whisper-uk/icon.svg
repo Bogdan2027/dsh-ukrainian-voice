@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="whisper-uk-mic" x1="13" y1="5" x2="25" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#62A8FF"/>
+      <stop offset="1" stop-color="#2B5FD3"/>
+    </linearGradient>
+  </defs>
+  <rect x="13.5" y="4.5" width="9" height="15.5" rx="4.5" fill="url(#whisper-uk-mic)"/>
+  <path d="M9.5 16.5v1.25a8.5 8.5 0 0 0 17 0V16.5" stroke="#3D76DD" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 26.25v3.75M13.25 30h9.5" stroke="#3D76DD" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M28.25 10.75a5.25 5.25 0 0 1 0 8" stroke="#E3AE47" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="28.25" cy="14.75" r="1.25" fill="#E3AE47"/>
+  <path d="M7.75 13.25a5.25 5.25 0 0 0 0 8" stroke="#62A8FF" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Entendo os riscos e quero continuar",
+  "confirm.cancel": "Cancelar",
+  "confirm.description": "O acesso total permite que novas sessões reduzam os passos de confirmação e realizem mais ações diretamente, incluindo operações sensíveis, alterações de arquivos ou comandos externos. Use apenas quando confiar nas tarefas subsequentes.",
+  "confirm.enable": "Ativar acesso total",
+  "confirm.title": "Ativar acesso total?",
+  "description": "Escolha o modo de permissão padrão para novas sessões",
+  "loading": "Carregando",
+  "preset.fullAccess": "Acesso total",
+  "preset.readOnly": "Somente leitura",
+  "preset.workspaceWrite": "Escrita no espaço de trabalho",
+  "title": "Permissão de sessão padrão",
+  "unavailable": "Indisponível"
+}

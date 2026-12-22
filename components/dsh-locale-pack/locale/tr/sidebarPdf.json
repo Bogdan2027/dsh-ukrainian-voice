@@ -1,0 +1,17 @@
+{
+  "failed": "PDF gösterilemiyor: {message}",
+  "loading": "Belge oluşturuluyor...",
+  "pageImage": "PDF sayfası {page}",
+  "password": "Bu PDF bir parola gerektiriyor; parola korumalı önizlemeler desteklenmiyor.",
+  "rendering": "Sayfa oluşturuluyor…",
+  "retry": "Yeniden dene",
+  "title": "Görüntü",
+  "unsupported": "Görüntü önizlemesi için dosyanın tam içeriği gereklidir.",
+  "workerFailed": "PDF oluşturma işlemi devam edemedi. Lütfen yeniden deneyin.",
+  "zoomControls": "Zum kontrolü",
+  "zoomFitWidth": "Genişliğe uyum",
+  "zoomIn": "Zum artır",
+  "zoomMenu": "Yakınlaştırma seç",
+  "zoomOut": "Uzaklaştır",
+  "zoomValue": "{percent}%"
+}

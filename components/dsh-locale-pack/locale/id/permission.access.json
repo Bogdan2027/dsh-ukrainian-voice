@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Saya memahami risikonya dan ingin melanjutkan",
+  "confirm.cancel": "Batal",
+  "confirm.description": "Akses penuh memungkinkan sesi baru mengurangi langkah konfirmasi dan melakukan lebih banyak tindakan langsung termasuk operasi sensitif perubahan file atau perintah eksternal. Gunakan hanya ketika Anda mempercayai tugas-tugas selanjutnya.",
+  "confirm.enable": "Aktifkan Akses penuh",
+  "confirm.title": "Aktifkan Akses penuh?",
+  "description": "Pilih mode izin default untuk sesi baru",
+  "loading": "Memuat",
+  "preset.fullAccess": "Akses penuh",
+  "preset.readOnly": "Hanya Baca",
+  "preset.workspaceWrite": "Tulis Ruang Kerja",
+  "title": "Izin sesi default",
+  "unavailable": "Tidak tersedia"
+}

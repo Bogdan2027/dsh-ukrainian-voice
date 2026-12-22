@@ -1,0 +1,11 @@
+{
+  "active": "Inafanya kazi",
+  "close": "Funga {name}",
+  "failureCapture": "Mwonekano wa awali haukuweza kuanza",
+  "failureDisplay": "Picha ya mwonekano wa awali haikuweza kuonyeshwa",
+  "failureScreenRecordingRequired": "Ruhusu kurekodi skrini kwa DSH Computer Use ili kutazama madirisha",
+  "failureUnavailable": "Maonyesho ya moja kwa moja hayapatikani katika eneo kazi hili",
+  "openPermissions": "Fungua ruhusa",
+  "retry": "Jaribu tena",
+  "title": "Uonyeshaji wa programu"
+}

@@ -1,0 +1,21 @@
+{
+  "candidate.noCwd": "(ingen cwd)",
+  "crumb.root": "Arbetsyta",
+  "drop.reference": "Referera till den här sessionen",
+  "drop.referenceFailed": "Kunde inte referera till den här sessionen. Försök igen.",
+  "fileOpen.close": "Stäng",
+  "fileOpen.failed": "Kunde inte öppna “{path}”. Försök igen eller stäng det här meddelandet.",
+  "fileOpen.retry": "Försök igen",
+  "fileOpen.title": "Kunde inte öppna filen",
+  "menu.addToChat": "Lägg till i chatten",
+  "menu.addToChatFailed": "Kunde inte lägga till filen. Gå tillbaka till chatten och försök igen.",
+  "section.files": "Filer & mappar",
+  "section.sessions": "Sessioner",
+  "section.subagents": "Subagenter",
+  "time.days": "{n}d",
+  "time.hours": "{n}h",
+  "time.minutes": "{n}min",
+  "time.months": "{n}mo",
+  "time.now": "nu",
+  "time.years": "{n}y"
+}

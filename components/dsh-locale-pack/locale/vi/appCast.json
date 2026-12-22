@@ -1,0 +1,11 @@
+{
+  "active": "Đang hoạt động",
+  "close": "Đóng {name}",
+  "failureCapture": "Không thể khởi động xem trước",
+  "failureDisplay": "Không thể hiển thị hình ảnh xem trước",
+  "failureScreenRecordingRequired": "Cho phép Ghi màn hình cho Việc sử dụng máy tính DSH để xem trước cửa sổ",
+  "failureUnavailable": "Xem trước trực tiếp không khả dụng trong Máy tính để bàn này",
+  "openPermissions": "Mở quyền",
+  "retry": "Thử lại",
+  "title": "Phạm vi ứng dụng"
+}

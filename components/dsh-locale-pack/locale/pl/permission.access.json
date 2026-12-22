@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Rozumiem ryzyko i chcę kontynuować",
+  "confirm.cancel": "Anuluj",
+  "confirm.description": "Pełny dostęp pozwala nowym sesjom skrócić kroki potwierdzania i wykonywać więcej działań bezpośrednio włączając w to operacje wrażliwe zmiany plików lub polecenia zewnętrzne. Używaj go tylko wtedy gdy ufasz kolejnym zadaniom.",
+  "confirm.enable": "Włącz Pełny dostęp",
+  "confirm.title": "Włączyć Pełny dostęp?",
+  "description": "Wybierz domyślny tryb praw dostępu dla nowych sesji",
+  "loading": "Ładowanie",
+  "preset.fullAccess": "Pełny dostęp",
+  "preset.readOnly": "Tylko do odczytu",
+  "preset.workspaceWrite": "Zapis obszaru roboczego",
+  "title": "Domyślne uprawnienia sesji",
+  "unavailable": "Niedostępne"
+}

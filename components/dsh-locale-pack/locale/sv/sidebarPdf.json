@@ -1,0 +1,17 @@
+{
+  "failed": "Kan inte visa PDF: {message}",
+  "loading": "Renderar dokument...",
+  "pageImage": "PDF-sida {page}",
+  "password": "Denna PDF kräver ett lösenord; lösenordsskyddade förhandsvisningar stöds inte.",
+  "rendering": "Renderar sida…",
+  "retry": "Försök igen",
+  "title": "Bild",
+  "unsupported": "Förhandsvisningen av bild kräver hela filinnehållet.",
+  "workerFailed": "PDF-renderingen kunde inte fortsätta. Försök igen.",
+  "zoomControls": "Zoomkontroller",
+  "zoomFitWidth": "Anpassa till bredd",
+  "zoomIn": "Zooma in",
+  "zoomMenu": "Välj zoomnivå",
+  "zoomOut": "Minska zoomen",
+  "zoomValue": "{percent}%"
+}

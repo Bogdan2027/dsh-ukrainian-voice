@@ -1,0 +1,11 @@
+{
+  "active": "In werking",
+  "close": "Sluit {name}",
+  "failureCapture": "De voorbeeldweergave kon niet worden gestart",
+  "failureDisplay": "De voorbeeldafbeelding kon niet worden weergegeven",
+  "failureScreenRecordingRequired": "Sta schermopname toe voor DSH Computer Use om vensters voor te bekijken",
+  "failureUnavailable": "Livevoorbeelden zijn niet beschikbaar in deze desktop",
+  "openPermissions": "Open toestemmingen",
+  "retry": "Opnieuw proberen",
+  "title": "Toepassingscast"
+}

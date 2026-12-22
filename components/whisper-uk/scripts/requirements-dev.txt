@@ -1,0 +1,2 @@
+# Only needed by scripts/make_test_wavs.py to synthesize Ukrainian test audio.
+edge-tts==7.4.2

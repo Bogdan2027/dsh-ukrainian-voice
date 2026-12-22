@@ -1,0 +1,465 @@
+{
+  "capturedAt": "2026-12-22",
+  "source": "Installed Python distributions in the development venv",
+  "note": "License fields are reproduced from package metadata; see each package's own license files for authoritative terms. The venv also contains edge-tts, used only for test-audio synthesis and not required at runtime.",
+  "packages": [
+    {
+      "name": "aiohappyeyeballs",
+      "version": "2.7.1",
+      "licenseExpression": null,
+      "licenseMetadata": "PSF-2.0",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "projectUrls": [
+        "Bug Tracker, https://github.com/aio-libs/aiohappyeyeballs/issues",
+        "Changelog, https://github.com/aio-libs/aiohappyeyeballs/blob/main/CHANGELOG.md",
+        "Documentation, https://aiohappyeyeballs.readthedocs.io",
+        "Repository, https://github.com/aio-libs/aiohappyeyeballs"
+      ]
+    },
+    {
+      "name": "aiohttp",
+      "version": "3.14.5",
+      "licenseExpression": "Apache-2.0 AND MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Homepage, https://github.com/aio-libs/aiohttp",
+        "Chat: Matrix, https://matrix.to/#/#aio-libs:matrix.org",
+        "Chat: Matrix Space, https://matrix.to/#/#aio-libs-space:matrix.org",
+        "CI: GitHub Actions, https://github.com/aio-libs/aiohttp/actions?query=workflow%3ACI"
+      ]
+    },
+    {
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "licenseExpression": null,
+      "licenseMetadata": "Apache 2.0",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "projectUrls": [
+        "Chat: Gitter, https://gitter.im/aio-libs/Lobby",
+        "CI: GitHub Actions, https://github.com/aio-libs/aiosignal/actions",
+        "Coverage: codecov, https://codecov.io/github/aio-libs/aiosignal",
+        "Docs: RTD, https://docs.aiosignal.org"
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "licenseExpression": "MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Documentation, https://anyio.readthedocs.io/en/latest/",
+        "Changelog, https://anyio.readthedocs.io/en/stable/versionhistory.html",
+        "Source code, https://github.com/agronholm/anyio",
+        "Issue tracker, https://github.com/agronholm/anyio/issues"
+      ]
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "licenseExpression": "MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Documentation, https://www.attrs.org/",
+        "Changelog, https://www.attrs.org/en/stable/changelog.html",
+        "GitHub, https://github.com/python-attrs/attrs",
+        "Funding, https://github.com/sponsors/hynek"
+      ]
+    },
+    {
+      "name": "av",
+      "version": "16.1.0",
+      "licenseExpression": "BSD-3-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Bug Tracker, https://github.com/PyAV-Org/PyAV/issues",
+        "Source Code, https://github.com/PyAV-Org/PyAV",
+        "homepage, https://pyav.basswood-io.com"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "licenseExpression": null,
+      "licenseMetadata": "MPL-2.0",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "projectUrls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "licenseExpression": "BSD-3-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Changes, https://click.palletsprojects.com/page/changes/",
+        "Chat, https://discord.gg/pallets",
+        "Documentation, https://click.palletsprojects.com/",
+        "Donate, https://palletsprojects.com/donate"
+      ]
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "licenseExpression": null,
+      "licenseMetadata": null,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "projectUrls": [
+        "Homepage, https://github.com/tartley/colorama"
+      ]
+    },
+    {
+      "name": "ctranslate2",
+      "version": "4.9.4",
+      "licenseExpression": null,
+      "licenseMetadata": "MIT",
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Documentation, https://opennmt.net/CTranslate2",
+        "Forum, https://forum.opennmt.net",
+        "Gitter, https://gitter.im/OpenNMT/CTranslate2",
+        "Source, https://github.com/OpenNMT/CTranslate2"
+      ]
+    },
+    {
+      "name": "edge-tts",
+      "version": "7.4.2",
+      "licenseExpression": "LGPL-3.0-only AND MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Homepage, https://github.com/rany2/edge-tts",
+        "Bug Tracker, https://github.com/rany2/edge-tts/issues"
+      ]
+    },
+    {
+      "name": "faster-whisper",
+      "version": "1.2.1",
+      "licenseExpression": null,
+      "licenseMetadata": "MIT",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "projectUrls": []
+    },
+    {
+      "name": "filelock",
+      "version": "4.7.0",
+      "licenseExpression": "MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Changelog, https://py-filelock.readthedocs.io/en/latest/changelog.html",
+        "Documentation, https://py-filelock.readthedocs.io",
+        "Homepage, https://github.com/tox-dev/filelock",
+        "Source, https://github.com/tox-dev/filelock"
+      ]
+    },
+    {
+      "name": "flatbuffers",
+      "version": "26.12.11",
+      "licenseExpression": null,
+      "licenseMetadata": "Apache 2.0",
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Documentation, https://google.github.io/flatbuffers/",
+        "Source, https://github.com/google/flatbuffers"
+      ]
+    },
+    {
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "licenseExpression": null,
+      "licenseMetadata": "Apache-2.0",
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Chat: Matrix, https://matrix.to/#/#aio-libs:matrix.org",
+        "Chat: Matrix Space, https://matrix.to/#/#aio-libs-space:matrix.org",
+        "CI: Github Actions, https://github.com/aio-libs/frozenlist/actions",
+        "Code of Conduct, https://github.com/aio-libs/.github/blob/master/CODE_OF_CONDUCT.md"
+      ]
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "licenseExpression": "BSD-3-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Changelog, https://filesystem-spec.readthedocs.io/en/latest/changelog.html",
+        "Documentation, https://filesystem-spec.readthedocs.io/en/latest/",
+        "Homepage, https://github.com/fsspec/filesystem_spec"
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "licenseExpression": null,
+      "licenseMetadata": "MIT",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "projectUrls": []
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.2",
+      "licenseExpression": "Apache-2.0",
+      "licenseMetadata": null,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "projectUrls": [
+        "Documentation, https://huggingface.co/docs/hub/xet/index",
+        "Homepage, https://github.com/huggingface/xet-core",
+        "Issues, https://github.com/huggingface/xet-core/issues",
+        "Repository, https://github.com/huggingface/xet-core.git"
+      ]
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.18.1",
+      "licenseExpression": "BSD-3-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "projectUrls": [
+        "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md",
+        "Homepage, https://github.com/pydantic/httpx2",
+        "Source, https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
+      ]
+    },
+    {
+      "name": "httpx2",
+      "version": "2.18.1",
+      "licenseExpression": "BSD-3-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "projectUrls": [
+        "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+        "Homepage, https://github.com/pydantic/httpx2",
+        "Source, https://github.com/pydantic/httpx2"
+      ]
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "2.8.0",
+      "licenseExpression": null,
+      "licenseMetadata": "Apache-2.0",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "projectUrls": []
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "licenseExpression": "BSD-3-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker, https://github.com/kjd/idna/issues",
+        "Source, https://github.com/kjd/idna"
+      ]
+    },
+    {
+      "name": "multidict",
+      "version": "7.3.0",
+      "licenseExpression": "Apache-2.0",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Homepage, https://github.com/aio-libs/multidict",
+        "Chat: Matrix, https://matrix.to/#/#aio-libs:matrix.org",
+        "Chat: Matrix Space, https://matrix.to/#/#aio-libs-space:matrix.org",
+        "CI: GitHub, https://github.com/aio-libs/multidict/actions"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "licenseExpression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "homepage, https://numpy.org",
+        "documentation, https://numpy.org/doc/",
+        "source, https://github.com/numpy/numpy",
+        "download, https://pypi.org/project/numpy/#files"
+      ]
+    },
+    {
+      "name": "nvidia-cublas-cu12",
+      "version": "12.9.2.10",
+      "licenseExpression": "LicenseRef-NVIDIA-Proprietary",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": []
+    },
+    {
+      "name": "nvidia-cuda-nvrtc-cu12",
+      "version": "12.9.86",
+      "licenseExpression": null,
+      "licenseMetadata": "LicenseRef-NVIDIA-Proprietary",
+      "licenseClassifiers": [
+        "License :: Other/Proprietary License"
+      ],
+      "projectUrls": []
+    },
+    {
+      "name": "nvidia-cudnn-cu12",
+      "version": "9.29.0.40",
+      "licenseExpression": "LicenseRef-NVIDIA-Proprietary",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": []
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "licenseExpression": null,
+      "licenseMetadata": "MIT License",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "projectUrls": []
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "licenseExpression": "Apache-2.0 OR BSD-2-Clause",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Documentation, https://packaging.pypa.io/",
+        "Source, https://github.com/pypa/packaging"
+      ]
+    },
+    {
+      "name": "propcache",
+      "version": "0.5.4",
+      "licenseExpression": null,
+      "licenseMetadata": "Apache-2.0",
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Chat: Matrix, https://matrix.to/#/#aio-libs:matrix.org",
+        "Chat: Matrix Space, https://matrix.to/#/#aio-libs-space:matrix.org",
+        "CI: GitHub Workflows, https://github.com/aio-libs/propcache/actions?query=branch:master",
+        "Code of Conduct, https://github.com/aio-libs/.github/blob/master/CODE_OF_CONDUCT.md"
+      ]
+    },
+    {
+      "name": "protobuf",
+      "version": "7.37.1",
+      "licenseExpression": null,
+      "licenseMetadata": "BSD-3-Clause",
+      "licenseClassifiers": [],
+      "projectUrls": []
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.5",
+      "licenseExpression": null,
+      "licenseMetadata": "MIT",
+      "licenseClassifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "projectUrls": [
+        "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+        "CI, https://github.com/yaml/pyyaml/actions",
+        "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+        "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core"
+      ]
+    },
+    {
+      "name": "tabulate",
+      "version": "0.10.0",
+      "licenseExpression": "MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Homepage, https://github.com/astanin/python-tabulate"
+      ]
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "licenseExpression": null,
+      "licenseMetadata": null,
+      "licenseClassifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "projectUrls": [
+        "Homepage, https://github.com/huggingface/tokenizers",
+        "Source, https://github.com/huggingface/tokenizers"
+      ]
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.2",
+      "licenseExpression": null,
+      "licenseMetadata": "MPL-2.0 AND MIT",
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "homepage, https://tqdm.github.io",
+        "repository, https://github.com/tqdm/tqdm",
+        "changelog, https://tqdm.github.io/releases",
+        "wiki, https://github.com/tqdm/tqdm/wiki"
+      ]
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "licenseExpression": "MIT",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Documentation, https://truststore.readthedocs.io",
+        "Source, https://github.com/sethmlarson/truststore"
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "licenseExpression": "PSF-2.0",
+      "licenseMetadata": null,
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation, https://typing-extensions.readthedocs.io/",
+        "Home, https://github.com/python/typing_extensions"
+      ]
+    },
+    {
+      "name": "yarl",
+      "version": "1.25.1",
+      "licenseExpression": null,
+      "licenseMetadata": "Apache-2.0",
+      "licenseClassifiers": [],
+      "projectUrls": [
+        "Chat: Matrix, https://matrix.to/#/#aio-libs:matrix.org",
+        "Chat: Matrix Space, https://matrix.to/#/#aio-libs-space:matrix.org",
+        "CI: GitHub Workflows, https://github.com/aio-libs/yarl/actions?query=branch:master",
+        "Code of Conduct, https://github.com/aio-libs/.github/blob/master/CODE_OF_CONDUCT.md"
+      ]
+    }
+  ]
+}

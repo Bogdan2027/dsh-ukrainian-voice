@@ -1,0 +1,11 @@
+{
+  "active": "In esecuzione",
+  "close": "Chiudi {name}",
+  "failureCapture": "L'anteprima non è riuscita ad avviarsi",
+  "failureDisplay": "L'immagine di anteprima non è potuta essere visualizzata",
+  "failureScreenRecordingRequired": "Consenti la registrazione dello schermo per l'uso del computer con DSH per visualizzare le finestre in anteprima",
+  "failureUnavailable": "Le anteprime in diretta non sono disponibili in questa Desktop",
+  "openPermissions": "Apri permessi",
+  "retry": "Riprova",
+  "title": "Cast dell'applicazione"
+}

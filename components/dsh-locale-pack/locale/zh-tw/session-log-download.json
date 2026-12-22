@@ -1,0 +1,16 @@
+{
+  "dialog.close": "關閉",
+  "dialog.commandFailed": "無法開始工作階段匯出。",
+  "dialog.errorTitle": "工作階段匯出失敗",
+  "dialog.preparingDescription": "正在準備一個 ZIP 檔案，其中包含所選的會話、其子會話以及附件。",
+  "dialog.preparingTitle": "正在匯出工作階段",
+  "dialog.session": "會話：{sessionId}",
+  "dialog.successDescription": "瀏覽器正在下載工作階段壓縮檔。",
+  "dialog.successTitle": "工作階段下載已開始",
+  "menu.copyMarkdown": "將會話複製為 Markdown 格式",
+  "menu.download": "下載工作階段記錄",
+  "menu.feedback": "意見回饋",
+  "toast.clipboardFailed": "無法寫入剪貼簿。請檢查剪貼簿權限後再試一次。",
+  "toast.copied": "會話已成功複製為 Markdown 格式。",
+  "toast.preparationFailed": "無法讀取會話內容以進行複製。請再試一次。"
+}

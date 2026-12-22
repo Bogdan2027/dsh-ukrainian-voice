@@ -1,0 +1,16 @@
+{
+  "dialog.close": "סגור",
+  "dialog.commandFailed": "לא ניתן היה להתחיל את ייצוא ההפעלה.",
+  "dialog.errorTitle": "ייצוא ההפעלה נכשל",
+  "dialog.preparingDescription": "מכינים ZIP שמכיל את הסשן הנבחר, הסשנים המשניים שלו והקבצים המצורפים.",
+  "dialog.preparingTitle": "ייצוא ההפעלה",
+  "dialog.session": "סשן: {sessionId}",
+  "dialog.successDescription": "הדפדפן מוריד את קובץ ZIP של ההפעלה.",
+  "dialog.successTitle": "הורדת ההפעלה החלה",
+  "menu.copyMarkdown": "העתק את המפגש כ‑Markdown",
+  "menu.download": "הורדת יומן ההפעלה",
+  "menu.feedback": "משוב",
+  "toast.clipboardFailed": "לא ניתן לכתוב למחברת ההעתקים. בדקו את הרשאות המחברת ונסו שוב.",
+  "toast.copied": "המפגש הועתק כ‑Markdown.",
+  "toast.preparationFailed": "לא ניתן לקרוא את המפגש לצורך העתקה. נסו שוב."
+}

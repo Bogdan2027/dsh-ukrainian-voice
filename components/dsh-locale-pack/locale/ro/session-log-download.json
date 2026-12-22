@@ -1,0 +1,16 @@
+{
+  "dialog.close": "Închide",
+  "dialog.commandFailed": "Nu s-a putut porni exportarea sesiunii.",
+  "dialog.errorTitle": "Exportarea sesiunii a eșuat",
+  "dialog.preparingDescription": "Se pregătește un ZIP care conține Sesiunea selectată, sub-Sesiunile sale și atașamentele.",
+  "dialog.preparingTitle": "Exportarea sesiunii",
+  "dialog.session": "Sesiune: {sessionId}",
+  "dialog.successDescription": "Browserul descarcă arhiva ZIP a sesiunii.",
+  "dialog.successTitle": "Descărcarea sesiunii a început",
+  "menu.copyMarkdown": "Copierea sesiunii ca Markdown",
+  "menu.download": "Descarcă jurnalul sesiunii",
+  "menu.feedback": "Feedback",
+  "toast.clipboardFailed": "Nu a fost posibilă scrierea în clipboard. Verificați permisiunile clipboard și încercați din nou.",
+  "toast.copied": "Sesiunea a fost copiată ca Markdown.",
+  "toast.preparationFailed": "Nu a fost posibilă citirea sesiunii pentru copiere. Încercați din nou."
+}

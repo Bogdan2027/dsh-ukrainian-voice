@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Mo lóye àwọn ewu náà, mo sì fẹ́ láti tẹ̀síwájú",
+  "confirm.cancel": "Kọ̀",
+  "confirm.description": "Ijọba kan ti o le ṣe awọn ọjọba mẹta ṣe awọn iṣẹlẹ tuntun lọwọlọwọ pẹlu awọn iṣẹlẹ tuntun ati awọn iṣẹlẹ tuntun ti o nira pẹlu awọn iṣẹlẹ tuntun ati awọn iṣẹlẹ tuntun ati awọn iṣẹlẹ tuntun. Ṣe aṣẹ rẹ tó kọ ṣe awọn iṣẹlẹ tuntun ti o nira.",
+  "confirm.enable": "Mú Ìwọlé kíkún ṣiṣẹ́",
+  "confirm.title": "Mú Ìwọlé kíkún ṣiṣẹ́?",
+  "description": "ọrọ ẹjọ lọ sí ọdún àwọn ọdún mẹta",
+  "loading": "ọdún òfin òfin òfin òfin òfin",
+  "preset.fullAccess": "Ìwọlé kíkún",
+  "preset.readOnly": "Ka nìkán",
+  "preset.workspaceWrite": "Ààyè iṣẹ́ ìkọ̀wé",
+  "title": "Ìyọ̀ndà Ìpàdé Àìyípadà",
+  "unavailable": "permission.access.unavailable"
+}

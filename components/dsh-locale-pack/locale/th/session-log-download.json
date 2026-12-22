@@ -1,0 +1,16 @@
+{
+  "dialog.close": "ปิด",
+  "dialog.commandFailed": "ไม่สามารถเริ่มการส่งออกเซสชันได้",
+  "dialog.errorTitle": "การส่งออกเซสชันล้มเหลว",
+  "dialog.preparingDescription": "กำลังเตรียมไฟล์ ZIP ที่มี Session ที่เลือก ส่วนประกอบย่อยของ Session นั้น รวมถึงไฟล์แนบต่าง ๆ",
+  "dialog.preparingTitle": "กำลังส่งออกเซสชัน",
+  "dialog.session": "Session: {sessionId}",
+  "dialog.successDescription": "เบราว์เซอร์กำลังดาวน์โหลดไฟล์ ZIP ของเซสชัน",
+  "dialog.successTitle": "เริ่มดาวน์โหลดเซสชันแล้ว",
+  "menu.copyMarkdown": "คัดลอกเซสชันเป็นรูปแบบ Markdown",
+  "menu.download": "ดาวน์โหลดบันทึกเซสชัน",
+  "menu.feedback": "ข้อเสนอแนะ",
+  "toast.clipboardFailed": "ไม่สามารถเขียนลงในคลิปบอร์ดได้ กรุณาตรวจสอบสิทธิ์คลิปบอร์ดแล้วลองอีกครั้ง",
+  "toast.copied": "เซสชันถูกคัดลอกเป็นรูปแบบ Markdown แล้ว",
+  "toast.preparationFailed": "ไม่สามารถอ่านเซสชันเพื่อคัดลอกได้ กรุณาลองอีกครั้ง"
+}

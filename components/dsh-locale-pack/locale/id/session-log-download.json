@@ -1,0 +1,16 @@
+{
+  "dialog.close": "Tutup",
+  "dialog.commandFailed": "Tidak dapat memulai ekspor Sesi.",
+  "dialog.errorTitle": "Ekspor Sesi gagal",
+  "dialog.preparingDescription": "Mempersiapkan ZIP yang berisi Session yang dipilih beserta sub Session-nya dan lampiran-lampirannya.",
+  "dialog.preparingTitle": "Mengekspor Sesi",
+  "dialog.session": "Session: {sessionId}",
+  "dialog.successDescription": "Peramban sedang mengunduh ZIP Sesi.",
+  "dialog.successTitle": "Unduhan Sesi dimulai",
+  "menu.copyMarkdown": "Salin Sesi sebagai Markdown",
+  "menu.download": "Unduh log sesi",
+  "menu.feedback": "Umpan balik",
+  "toast.clipboardFailed": "Tidak dapat menulis ke clipboard. Periksa izin clipboard dan coba lagi.",
+  "toast.copied": "Sesi telah disalin sebagai Markdown.",
+  "toast.preparationFailed": "Tidak dapat membaca Sesion untuk disalin. Coba lagi."
+}

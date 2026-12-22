@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Comprendo i rischi e voglio continuare",
+  "confirm.cancel": "Annulla",
+  "confirm.description": "L accesso completo consente alle nuove sessioni di ridurre i passaggi di conferma e di eseguire più azioni direttamente, inclusi interventi sensibili modifiche di file o comandi esterni. Utilizzatelo solo quando si ha fiducia nelle operazioni successive.",
+  "confirm.enable": "Attiva Accesso completo",
+  "confirm.title": "Attivare Accesso completo?",
+  "description": "Scegliere il modalitÃ di permesso predefinito per le nuove sessioni",
+  "loading": "In carico",
+  "preset.fullAccess": "Accesso completo",
+  "preset.readOnly": "Sola lettura",
+  "preset.workspaceWrite": "Scrittura area di lavoro",
+  "title": "Permessi sessione predefiniti",
+  "unavailable": "Non disponibile"
+}

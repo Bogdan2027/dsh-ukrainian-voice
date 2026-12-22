@@ -1,0 +1,21 @@
+{
+  "candidate.noCwd": "(brak cwd)",
+  "crumb.root": "Obszar roboczy",
+  "drop.reference": "Odnóż się do tej sesji",
+  "drop.referenceFailed": "Nie udało się odnieść do tej sesji. Spróbuj ponownie.",
+  "fileOpen.close": "Zamknij",
+  "fileOpen.failed": "Nie udało się otworzyć „{path}”. Spróbuj ponownie albo zamknij to powiadomienie.",
+  "fileOpen.retry": "Spróbuj ponownie",
+  "fileOpen.title": "Nie udało się otworzyć pliku",
+  "menu.addToChat": "Dodaj do czatu",
+  "menu.addToChatFailed": "Nie udało się dodać pliku. Wróć do czatu i spróbuj ponownie.",
+  "section.files": "Pliki i foldery",
+  "section.sessions": "Sesje",
+  "section.subagents": "Subagenci",
+  "time.days": "{n}d",
+  "time.hours": "{n}h",
+  "time.minutes": "{n}min",
+  "time.months": "{n}mo",
+  "time.now": "teraz",
+  "time.years": "{n}y"
+}

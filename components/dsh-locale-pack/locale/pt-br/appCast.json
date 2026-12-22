@@ -1,0 +1,11 @@
+{
+  "active": "Em operação",
+  "close": "Fechar {name}",
+  "failureCapture": "A pré-visualização não pôde ser iniciada",
+  "failureDisplay": "A imagem de pré-visualização não pôde ser exibida",
+  "failureScreenRecordingRequired": "Permitir Gravação de Tela para Uso do Computador com DSH a fim de pré-visualizar janelas",
+  "failureUnavailable": "As pré-visualizações ao vivo não estão disponíveis neste Desktop",
+  "openPermissions": "Abrir permissões",
+  "retry": "Tentar novamente",
+  "title": "Cast da aplicação"
+}

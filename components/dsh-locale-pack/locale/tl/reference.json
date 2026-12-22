@@ -1,0 +1,21 @@
+{
+  "candidate.noCwd": "(walang cwd)",
+  "crumb.root": "Lugar ng trabaho",
+  "drop.reference": "Sanggunianin ang sesyong ito",
+  "drop.referenceFailed": "Hindi maisanggunian ang sesyong ito. Subukang muli.",
+  "fileOpen.close": "Isara",
+  "fileOpen.failed": "Hindi mabuksan ang “{path}”. Subukan muli o isara ang mensaheng ito.",
+  "fileOpen.retry": "Subukan muli",
+  "fileOpen.title": "Hindi mabuksan ang file",
+  "menu.addToChat": "Idagdag sa chat",
+  "menu.addToChatFailed": "Hindi mailagay ang file. Bumalik sa chat at subukan muli.",
+  "section.files": "Mga file at folder",
+  "section.sessions": "Mga sesyon",
+  "section.subagents": "Mga subagent",
+  "time.days": "{n}d",
+  "time.hours": "{n}h",
+  "time.minutes": "{n}min",
+  "time.months": "{n}mo",
+  "time.now": "ngayon",
+  "time.years": "{n}y"
+}

@@ -1,0 +1,16 @@
+# Downloaded at setup time; never commit these local artifacts.
+components/whisper-uk/runtime/venv/
+components/whisper-uk/data/
+components/whisper-uk/logs/
+**/__pycache__/
+*.py[cod]
+
+# Local test/log output
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

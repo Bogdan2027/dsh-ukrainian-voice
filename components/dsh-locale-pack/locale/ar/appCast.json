@@ -1,0 +1,11 @@
+{
+  "active": "جارٍ التشغيل",
+  "close": "أغلق {name}",
+  "failureCapture": "لم تتمكن المعاينة من البدء",
+  "failureDisplay": "لم يتسنّ عرض صورة المعاينة",
+  "failureScreenRecordingRequired": "سمح بتسجيل الشاشة لاستخدام DSH على الكمبيوتر لمعاينة النوافذ",
+  "failureUnavailable": "المعاينات المباشرة غير متاحة في سطح المكتب هذا",
+  "openPermissions": "افتح الصلاحيات",
+  "retry": "أعد المحاولة",
+  "title": "تجميع التطبيق"
+}

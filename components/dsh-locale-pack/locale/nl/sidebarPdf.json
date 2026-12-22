@@ -1,0 +1,17 @@
+{
+  "failed": "Het is niet mogelijk om de PDF weer te geven: {message}",
+  "loading": "Document renderen...",
+  "pageImage": "PDF-pagina {page}",
+  "password": "Deze PDF vereist een wachtwoord; met een wachtwoord beveiligde voorvertoningen worden niet ondersteund.",
+  "rendering": "Pagina renderen…",
+  "retry": "Opnieuw proberen",
+  "title": "Afbeelding",
+  "unsupported": "Voor een voorafbeelding van een afbeelding zijn de volledige bestandsinhoud nodig.",
+  "workerFailed": "Het PDF-renderproces kon niet doorgaan. Probeer het opnieuw.",
+  "zoomControls": "Zoombediening",
+  "zoomFitWidth": "Breedte aanpassen",
+  "zoomIn": "Zoom in",
+  "zoomMenu": "Kies zoom",
+  "zoomOut": "Zoom uit",
+  "zoomValue": "{percent}%"
+}

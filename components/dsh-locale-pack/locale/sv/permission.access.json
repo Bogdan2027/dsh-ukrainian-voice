@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Jag förstår riskerna och vill fortsätta",
+  "confirm.cancel": "Avbryt",
+  "confirm.description": "Fullständig åtkomst gör att nya sessioner kan minska bekräftningsstegen och utföra fler åtgärder direkt inklusive känsliga operationer filändringar eller externa kommandon. Använd det endast när du litar på de efterföljande uppgifterna.",
+  "confirm.enable": "Aktivera Full åtkomst",
+  "confirm.title": "Aktivera Full åtkomst?",
+  "description": "Välj standardrättighetsläge för nya sessioner",
+  "loading": "Laddar",
+  "preset.fullAccess": "Full åtkomst",
+  "preset.readOnly": "Skrivskyddad",
+  "preset.workspaceWrite": "Skriv i arbetsyta",
+  "title": "Standardsessionstillstånd",
+  "unavailable": "Ogilligt"
+}

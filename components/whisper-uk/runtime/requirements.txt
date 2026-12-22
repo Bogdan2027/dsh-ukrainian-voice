@@ -1,0 +1,11 @@
+# Runtime installed into runtime/venv by scripts/setup-engine.ps1.
+# faster-whisper 1.2.1 calls av.open(metadata_errors=...), which PyAV 19 removed.
+faster-whisper==1.2.1
+av==16.1.0
+onnxruntime==1.32.0
+# CUDA 12 runtime libraries used by CTranslate2 for the default cuda/float16 mode.
+# They are large (~1.3 GB) but make warm transcription sub-second on RTX 2080.
+# Without them the worker falls back to cpu/int8 automatically.
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.29.0.40
+nvidia-cuda-nvrtc-cu12==12.9.86

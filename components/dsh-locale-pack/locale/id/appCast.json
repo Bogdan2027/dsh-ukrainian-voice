@@ -1,0 +1,11 @@
+{
+  "active": "Beroperasi",
+  "close": "Tutup {name}",
+  "failureCapture": "Pratinjau tidak dapat dimulai",
+  "failureDisplay": "Gambar pratinjau tidak dapat ditampilkan",
+  "failureScreenRecordingRequired": "Izinkan Perekaman Layar untuk Penggunaan Komputer DSH guna mempratinjau jendela",
+  "failureUnavailable": "Pratinjau Langsung tidak tersedia di Desktop ini",
+  "openPermissions": "Buka Izin",
+  "retry": "Coba Lagi",
+  "title": "Pemetaan Aplikasi"
+}

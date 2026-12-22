@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "لغو",
+  "browser.create": "ایجاد",
+  "browser.createIn": "پوشه جدید در \"{name}\"",
+  "browser.editPath": "ویرایش مسیر",
+  "browser.folderName": "نام پوشه",
+  "browser.home": "خانه",
+  "browser.loading": "بارگذاری…",
+  "browser.newFolder": "پوشه جدید",
+  "browser.open": "باز کردن",
+  "browser.showHidden": "فایل‌های پنهان را نمایش ده",
+  "browser.title": "انتخاب مسیر فضای کاری",
+  "browser.truncated": "پوشه‌های بیش از حد برای فهرست‌بندی؛ تنها بخش آغازین نمایش داده می‌شود.",
+  "browser.untitledFolder": "پوشه بدون عنوان"
+}

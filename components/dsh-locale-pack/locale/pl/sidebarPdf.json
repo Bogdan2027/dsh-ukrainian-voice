@@ -1,0 +1,17 @@
+{
+  "failed": "Nie można wyświetlić pliku PDF: {message}",
+  "loading": "Renderowanie dokumentu...",
+  "pageImage": "Strona PDF {page}",
+  "password": "Ten plik PDF wymaga hasła; podglądy chronione hasłem nie są obsługiwane.",
+  "rendering": "Renderowanie strony…",
+  "retry": "Ponów",
+  "title": "Obraz",
+  "unsupported": "Przeglądanie obrazu wymaga całej zawartości pliku.",
+  "workerFailed": "Proces renderowania PDF nie mógł być kontynuowany. Spróbuj ponownie.",
+  "zoomControls": "Kontrola powiększania",
+  "zoomFitWidth": "Dostosuj do szerokości",
+  "zoomIn": "Zwiększ powiększanie",
+  "zoomMenu": "Wybierz stopień powiększania",
+  "zoomOut": "Pomniejsz",
+  "zoomValue": "{percent}%"
+}

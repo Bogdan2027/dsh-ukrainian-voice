@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "Ghairi",
+  "browser.create": "Unda",
+  "browser.createIn": "Folda mpya katika \"{name}\"",
+  "browser.editPath": "Hariri njia",
+  "browser.folderName": "Jina la folda",
+  "browser.home": "Nyumbani",
+  "browser.loading": "Inapakia…",
+  "browser.newFolder": "Folda mpya",
+  "browser.open": "Fungua",
+  "browser.showHidden": "Onyesha mafaili yaliyofichwa",
+  "browser.title": "Chagua Saraka ya Nafasi ya Kazi",
+  "browser.truncated": "Saraka nyingi mno kuorodheshwa; mwanzo pekee unaonyeshwa.",
+  "browser.untitledFolder": "Folda bila jina"
+}

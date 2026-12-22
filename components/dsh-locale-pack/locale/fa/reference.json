@@ -1,0 +1,21 @@
+{
+  "candidate.noCwd": "(بدون cwd)",
+  "crumb.root": "فضای کاری",
+  "drop.reference": "مرجع این جلسه را ذخیره کن",
+  "drop.referenceFailed": "نتوانستم مرجع این جلسه را ذخیره کنم. دوباره تلاش کن.",
+  "fileOpen.close": "ببندید",
+  "fileOpen.failed": "نتوانستیم «{path}» را باز کنیم. لطفاً دوباره امتحان کنید یا این پیام را ببندید.",
+  "fileOpen.retry": "دوباره امتحان کنید",
+  "fileOpen.title": "نتوانستیم فایل را باز کنیم",
+  "menu.addToChat": "افزودن به چت",
+  "menu.addToChatFailed": "نتوانستیم فایل را افزایش دهیم. به چت برگردید و دوباره امتحان کنید.",
+  "section.files": "فایل‌ها و پوشه‌ها",
+  "section.sessions": "نشست‌ها",
+  "section.subagents": "زیرعامل‌ها",
+  "time.days": "{n}d",
+  "time.hours": "{n}h",
+  "time.minutes": "{n}min",
+  "time.months": "{n}mo",
+  "time.now": "اکنون",
+  "time.years": "{n}y"
+}

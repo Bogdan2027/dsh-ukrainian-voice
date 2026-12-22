@@ -1,0 +1,14 @@
+{
+  "confirm.acknowledge": "Riskleri anlıyorum ve devam etmek istiyorum",
+  "confirm.cancel": "İptal",
+  "confirm.description": "Tam erişim sayesinde yeni oturumlar onay adımlarını azaltabilir ve hassas işlemler dosya değişiklikleri veya harici komutlar dahil olmak üzere daha fazla işlemi doğrudan gerçekleştirebilir. Yalnızca sonraki görevlere güvendiğinizde bunu kullanın.",
+  "confirm.enable": "Tam erişimi etkinleştir",
+  "confirm.title": "Tam erişim etkinleştirilsin mi?",
+  "description": "Yeni oturumlar için varsayılan izin modunu seçin",
+  "loading": "Yükleme",
+  "preset.fullAccess": "Tam erişim",
+  "preset.readOnly": "Salt Okunur",
+  "preset.workspaceWrite": "Çalışma Alanına Yazma",
+  "title": "Varsayılan oturum izni",
+  "unavailable": "Kullanılamıyor"
+}

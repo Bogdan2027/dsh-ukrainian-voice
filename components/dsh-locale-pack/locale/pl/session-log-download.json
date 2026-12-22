@@ -1,0 +1,16 @@
+{
+  "dialog.close": "Zamknij",
+  "dialog.commandFailed": "Nie można rozpocząć eksportu sesji.",
+  "dialog.errorTitle": "Eksport sesji nie powiódł się",
+  "dialog.preparingDescription": "Przygotowuje się plik ZIP zawierający wybraną sesję jej podsesje oraz załączniki.",
+  "dialog.preparingTitle": "Eksportowanie sesji",
+  "dialog.session": "Sesja: {sessionId}",
+  "dialog.successDescription": "Przeglądarka pobiera plik ZIP sesji.",
+  "dialog.successTitle": "Rozpoczęto pobieranie sesji",
+  "menu.copyMarkdown": "Skopiuj sesję jako Markdown",
+  "menu.download": "Pobierz dziennik sesji",
+  "menu.feedback": "Opinia",
+  "toast.clipboardFailed": "Nie udało się zapisać do schowka. Sprawdź uprawnienia do schowka i spróbuj ponownie.",
+  "toast.copied": "Sesja została skopiowana jako Markdown.",
+  "toast.preparationFailed": "Nie udało się odczytać sesji w celu skopiowania. Spróbuj ponownie."
+}

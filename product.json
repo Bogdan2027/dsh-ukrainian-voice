@@ -1,0 +1,47 @@
+{
+  "name": "DSH Ukrainian Voice",
+  "id": "dsh-ukrainian-voice",
+  "version": "0.1.0",
+  "description": "Local Ukrainian voice input for DeepSeek Harness with Whisper and Ukrainian interface localization",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Bogdan Mykhailiv",
+  "created": "2026-12-22",
+  "compatibility": {
+    "dsh": "0.3.0-rc.4",
+    "platform": "Windows x64 (tested)",
+    "gpu": "NVIDIA GeForce RTX 2080, CUDA 12 libraries optional (CPU fallback available)"
+  },
+  "components": [
+    {
+      "id": "whisper-uk",
+      "title": "Whisper Ukrainian voice input for DSH",
+      "path": "components/whisper-uk",
+      "version": "0.1.0",
+      "package": "@local/dsh-whisper-uk",
+      "origin": "original",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Bogdan Mykhailiv",
+      "licenseFile": "components/whisper-uk/LICENSE"
+    },
+    {
+      "id": "dsh-locale-pack",
+      "title": "dsh-locale-pack",
+      "path": "components/dsh-locale-pack",
+      "version": "0.11.1",
+      "origin": "third-party",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 dsh-locale-pack contributors",
+      "licenseFile": "components/dsh-locale-pack/LICENSE",
+      "source": "https://github.com/sayho-pm/dsh-locale-pack"
+    }
+  ],
+  "externalRuntime": {
+    "model": {
+      "id": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "license": "MIT (per Hugging Face model card metadata)",
+      "includedInSourceArchive": false
+    },
+    "pythonPackages": "runtime/requirements.txt in components/whisper-uk (installed separately from PyPI)",
+    "dsh": "DeepSeek Harness 0.3.0-rc.4 and the official Voice input bundle are prerequisites, not included"
+  }
+}

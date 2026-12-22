@@ -1,0 +1,11 @@
+{
+  "allow": "Pahintulutan",
+  "allowOnce": "Payagan nang isang beses",
+  "detail.aria": "Mga detalye ng pag-apruba",
+  "escalation": "Ang tool na {toolName} ay humihiling ng pribilihiyadong pagpapatakbo",
+  "reject": "Tanggihan",
+  "rejectCountdown": "Tanggihan ({seconds}s)",
+  "rememberChoice": "Tandaan ang aking pagpili",
+  "rememberChoiceForApp": "Tandaan ang aking pagpili para sa app na ito",
+  "waiting": "Naghihintay ng pag-apruba"
+}

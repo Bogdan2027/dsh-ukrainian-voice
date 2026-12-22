@@ -1,0 +1,15 @@
+{
+  "browser.cancel": "ביטול",
+  "browser.create": "יצור",
+  "browser.createIn": "תיקייה חדשה ב\"{name}\"",
+  "browser.editPath": "ערוך מסלול",
+  "browser.folderName": "שם תיקייה",
+  "browser.home": "בית",
+  "browser.loading": "טוען…",
+  "browser.newFolder": "תיקייה חדשה",
+  "browser.open": "פתח",
+  "browser.showHidden": "הצג קבצים נסתרים",
+  "browser.title": "בחר תיקיית מרחב עבודה",
+  "browser.truncated": "יש יותר מדי תיקיות לרשימה; מוצג רק החלק הראשון.",
+  "browser.untitledFolder": "תיקייה ללא שם"
+}
